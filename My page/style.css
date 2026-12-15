@@ -1,0 +1,89 @@
+body {
+  background: rgb(160, 216, 235);
+  font-family: Arial, Helvetica, sans-serif;
+}
+p {
+    font-size: 14px;
+}
+.container-1 {
+    background: rgb(33, 46, 192);
+  border-color: black;
+  border-style: solid;
+  display:flex;
+  align-items: center;
+  flex-direction: column;
+  width: 1000px;
+  height: auto;
+  margin: 15px;
+}
+.container-2 {
+    background: rgb(89, 33, 192);
+  border-color: black;
+  border-style: solid;
+  display:flex;
+  align-items: center;
+  flex-direction: column;
+  width: 1000px;
+  height: auto;
+  margin: 15px;
+}
+.container-3 {
+  background: rgb(238, 234, 15);
+  border-color: black;
+  border-style: solid;
+  display:flex;
+  align-items: center;
+  flex-direction: column;
+  width: 1000px;
+  height: auto;
+  margin: 15px;
+}
+.rainbow {
+  display:flex;
+  align-items: left;
+  flex-direction: column;
+  margin: 15px;
+}
+.rings {
+  display:flex;
+  align-items: left;
+  flex-direction: column;
+  margin: 15px;
+}
+img {
+  height: auto;
+  width:auto;
+  display: flex;
+  justify-self: center;
+}
+.cit {
+  font-size: 10px;
+}
+.Hobbies {
+background: rgb(238, 60, 15);
+  border-color: black;
+  border-style: solid;
+  display:flex;
+  align-items: left;
+  
+  flex-direction: column;
+  width: 1000px;
+  height: auto;
+  margin: 15px;
+  margin-right:15px;
+  margin-left:15px;
+}
+.marit {
+  background: rgb(15, 238, 164);
+  border-color: black;
+  border-style: solid;
+  display:flex;
+  align-items: left;
+  
+  flex-direction: column;
+  width: 1000px;
+  height: auto;
+  margin: 15px;
+  margin-right:15px;
+  margin-left:15px;
+}
