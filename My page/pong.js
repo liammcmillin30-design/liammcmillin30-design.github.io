@@ -4,6 +4,7 @@ let ballPositionX = 200;
 let ballPosisionY = 200;
 let ballSpeedX = 4;
 let ballSpeedY = 0;
+let ballSize = 10;
 let paddleLeftX = 0;
 let paddleLeftY = 200;
 let paddleRightX = 400;
@@ -26,7 +27,7 @@ function draw() {
   background(0);
   rect(paddleLeftX, paddleLeftY, paddleWidth, paddleHeight);
   rect(paddleRightX, paddleRightY, paddleWidth, paddleHeight);
-  square(ballPositionX, ballPositionY, 10);
+  square(ballPositionX, ballPositionY, ballSize);
   text(leftScore, 75, 50);
   text(rightScore, 320, 50);
 
